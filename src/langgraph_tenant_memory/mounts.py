@@ -764,7 +764,7 @@ class AuthorityScopedMemoryBackend:
             store=self._store,
             tenant_id=self._tenant_text,
             agent_key=self._agent_text,
-            audience=self._audience,  # type: ignore[arg-type]
+            audience=self._audience,
             actor_key=actor_key,
             source_grants=self._source_grants,
             retention=self._retention,
